@@ -1,0 +1,29 @@
+AgentFox — proprietary license
+
+Copyright (c) 2026 LiGro Studio. All rights reserved.
+
+AgentFox (the Firefox add-on and the AgentFox helper program) is proprietary software. It is not
+open source.
+
+You may install and use AgentFox free of charge, for personal and commercial purposes.
+
+Without written permission of the copyright holder you may not:
+- copy AgentFox, other than as needed to install and use it;
+- modify it, create derivative works from it, or publish modified versions;
+- distribute, sublicense, rent or sell it;
+- reverse-engineer, decompile or disassemble it, except to the extent that applicable law
+  expressly permits this despite this limitation.
+
+Source code may be given to Mozilla for the review of the add-on; this does not grant anyone else
+any right to it.
+
+AgentFox includes third-party software that is licensed under its own terms (MIT, BSD, ISC,
+Apache-2.0, MPL-2.0). Those terms apply to those parts and are listed in THIRD-PARTY-NOTICES.txt
+inside the add-on and next to the helper program.
+
+AGENTFOX IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH AGENTFOX OR ITS USE. YOU USE AI AGENTS WITH AGENTFOX AT YOUR OWN RISK: THE ACTIONS
+AN AGENT TAKES ARE THE RESPONSIBILITY OF THE PERSON WHO RUNS IT.
