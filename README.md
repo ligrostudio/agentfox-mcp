@@ -10,7 +10,7 @@ every tab it opens. A small fox in the corner says what the agent is doing.
 
 AgentFox has two parts:
 
-- **the Firefox add-on** — [AgentFox on Firefox Add-ons](https://addons.mozilla.org/firefox/search/?q=AgentFox);
+- **the Firefox add-on** — [AgentFox on Firefox Add-ons](https://addons.mozilla.org/firefox/addon/agent_fox/);
 - **the helper** — the npm package [`agentfox-mcp`](https://www.npmjs.com/package/agentfox-mcp):
   the MCP server for your agent and the bridge to Firefox. It runs on your computer only.
 
@@ -18,17 +18,17 @@ This repository holds the documentation and the release files. The source code i
 
 ## Install
 
-1. Install the add-on: [AgentFox on Firefox Add-ons](https://addons.mozilla.org/firefox/search/?q=AgentFox) (Firefox 140 or newer).
+1. Install the add-on: [AgentFox on Firefox Add-ons](https://addons.mozilla.org/firefox/addon/agent_fox/) (Firefox 140 or newer).
 2. Install [Node.js](https://nodejs.org) 20 or newer.
 3. In a terminal:
 
    ```sh
-   npx -y agentfox-mcp@0.15.0 install
+   npx -y agentfox-mcp@0.16.0 install
    ```
 
 4. Back in Firefox, the AgentFox setup page finds your agents and connects the ones you choose.
 
-Check the setup any time: `npx -y agentfox-mcp@0.15.0 doctor`.
+Check the setup any time: `npx -y agentfox-mcp@0.16.0 doctor`.
 
 ## What the agent gets
 
@@ -62,7 +62,7 @@ pages reach the agent as ••••, and a file is attached to a form only aft
 | `request_access` | Ask the user (a dialog in Firefox) to let you use their logged-in session for one site (their mail, GitHub). |
 | `tab_close` | Close an agent tab. |
 | `navigate` | Navigate an agent tab to a URL, or "back", "forward", "reload". |
-| `request_real_input` | Ask the user (dialog in Firefox) to restart this browser with real input (WebDriver BiDi): trusted clicks and typing. |
+| `request_real_input` | Ask the user (dialog in Firefox) to restart this browser with real input: trusted clicks and typing. |
 
 ### Reading pages
 

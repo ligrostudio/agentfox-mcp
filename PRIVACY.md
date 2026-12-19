@@ -1,12 +1,16 @@
 # AgentFox — Privacy Policy
 
-**Effective date:** [date of publication]
+**Effective date:** December 19, 2026
 
 ## In short
 AgentFox does not collect your data. The developer has no servers: nothing is sent to us, there is
 no analytics, no telemetry, no advertising and no tracking, and nothing is sold or shared.
 AgentFox works entirely on your computer, between Firefox and an AI agent that **you** install and
 connect (for example Claude Code, Codex, Cursor or Gemini CLI).
+
+When you install AgentFox, Firefox says that it handles website content and browsing activity. This
+means the content and addresses of the agent's own tabs, which AgentFox passes to the helper and to
+your agent on your computer, as described below. None of it reaches the developer.
 
 ## How AgentFox works
 AgentFox has two parts on your computer: this Firefox extension and a small helper program. The
@@ -52,7 +56,7 @@ on the Recordings page, and remove everything by uninstalling the extension and 
 `.agentfox` folder in your home folder.
 
 ## Contact
-[contact e-mail or address]. If this policy changes, the new version will be published on the
+Write to ligro.info@gmail.com. If this policy changes, the new version will be published on the
 add-on page with a new date.
 
 ---
