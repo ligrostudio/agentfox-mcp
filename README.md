@@ -14,7 +14,7 @@ AgentFox has two parts:
 - **the helper** — the npm package [`agentfox-mcp`](https://www.npmjs.com/package/agentfox-mcp):
   the MCP server for your agent and the bridge to Firefox. It runs on your computer only.
 
-This repository holds the documentation and the release files. The source code is not public.
+This repository holds the documentation. The source code is not public.
 
 ## Install
 
@@ -123,11 +123,6 @@ pages reach the agent as ••••, and a file is attached to a form only aft
 AgentFox collects no data and has no servers. Page content of the agent's tabs goes only to the
 helper on your computer and from there to the agent you connected. Recordings and logs stay on your
 computer. The full policy: [PRIVACY.md](PRIVACY.md).
-
-## Releases
-
-Each [release](../../releases) has the helper package (`agentfox-mcp-<version>.tgz`, the same as on
-npm) and its third-party notices. The add-on itself is installed from Firefox Add-ons.
 
 ## License
 
