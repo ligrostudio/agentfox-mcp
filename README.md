@@ -30,12 +30,18 @@ This repository holds the documentation. The source code is not public.
 
 Check the setup any time: `npx -y agentfox-mcp@latest doctor`.
 
+Firefox updates the add-on by itself; the helper does not update itself. When the AgentFox menu asks
+for a newer helper, run the install command again and restart Firefox.
+
 ## What the agent gets
 
 - **Its own tabs.** They open in an isolated container: no cookies or sign-ins of yours. Your
   other tabs are never visible to it.
 - **Your account only when you allow it.** The agent asks for one site; you answer in Firefox
   (once, until restart, or always). A click that buys, pays, deletes or sends there asks you first.
+- **A session, if you want no questions.** For 10 to 60 minutes one chat may use your accounts on any
+  site without asking each time; only file uploads still ask. You start it, you can end it at any
+  moment, and at the end you see what the agent did.
 - **Cheap reading.** An outline of the page first, then only the block it needs; articles, tables
   and card lists come as clean text.
 - **Site checks.** Speed, accessibility and SEO audits; the page on phone, tablet and desktop at
@@ -43,6 +49,18 @@ Check the setup any time: `npx -y agentfox-mcp@latest doctor`.
 - **Videos.** A recording of the agent's tab with highlights and an event log, after you allow it.
 - **Talking with you in Firefox.** The fox shows the agent's short messages and questions, and you
   can write to the agent from the AgentFox menu.
+
+## What you get, with or without an agent
+
+- **Screenshots.** The visible part or the whole page, with an editor: draw, number, hide, crop, add
+  text or a logo; save as PNG, JPG or WebP, or send it to your agent.
+- **Show the agent a part of the screen.** Select it on any page, mark what matters, send it to a chat.
+- **Page check.** Speed, accessibility, search, security and clarity for AI agents, with a report you
+  can download. Mark a finding as "not an error" and it stays out of the way.
+- **Multi-screen.** Your site on a phone, a tablet and a laptop side by side.
+- **Screen recording.** A Firefox window or one tab, with drawing and your voice.
+- **Look-alike sites.** A warning when a site's address imitates a well-known one. The check runs on
+  your computer.
 
 You stay in charge: pause the agent from the AgentFox menu and take over any time. Passwords on
 pages reach the agent as ••••, and a file is attached to a form only after you confirm it.
@@ -59,7 +77,7 @@ pages reach the agent as ••••, and a file is attached to a form only aft
 | `browser_select` | Choose which connected Firefox the other tools act on, by name or id from browsers_list. |
 | `tabs_list` | Tabs you may use (yours, opened from them, shared by the user) with their mode: [isolated] = no user cookies, [user login: site] = the user's session there; sites granted login access; input mode. |
 | `tab_create` | Open a new agent tab, optionally at a URL; waits for the load. |
-| `request_access` | Ask the user (a dialog in Firefox) to let you use their logged-in session for one site (their mail, GitHub). |
+| `request_access` | Ask the user (Firefox dialog) for their logged-in session on one site, only when the task needs their account; or a timed session for a task (guide: tabs). |
 | `tab_close` | Close an agent tab. |
 | `navigate` | Navigate an agent tab to a URL, or "back", "forward", "reload". |
 | `request_real_input` | Ask the user (dialog in Firefox) to restart this browser with real input: trusted clicks and typing. |
@@ -98,7 +116,7 @@ pages reach the agent as ••••, and a file is attached to a form only aft
 | `read_console` | Console of the tab: errors and warnings by default. |
 | `emulate_device` | The tab as a phone or tablet: size, pixel ratio, mobile User-Agent, touch. |
 | `set_conditions` | Other conditions for the tab (needs real input): dark/light, offline, a place (as_user_from: language, time zone, location), or locale/timezone/geolocation. |
-| `multi_screen` | The page on phone, tablet and desktop at once (without real input: in the lab Firefox, no logins). |
+| `multi_screen` | The page on phone, tablet and desktop at once (no real input: lab Firefox, no logins). |
 | `layout_sweep` | Resize a page through widths (default 320–1920, step 40; without real input it runs in the background lab Firefox): exact breakpoints (what appears/disappears) and which layout problems happen at which widths. |
 | `on_screens` | Do the same action on several screen tabs at once (from multi_screen with keep_tabs: true): click or type finds the element by text/label on each screen; scroll, key and navigate as usual. |
 | `page_audit` | Site check: speed (TTFB, FCP, LCP, INP, requests, images), layout, accessibility (axe-core, WCAG AA), SEO (meta, headings, JSON-LD, robots.txt), errors (failed requests, mixed content, console). |
@@ -115,8 +133,8 @@ pages reach the agent as ••••, and a file is attached to a form only aft
 
 | Tool | What it does |
 |---|---|
-| `fox_message` | Show the user a short message in Firefox: Fox says it on the page they are looking at, and it stays in the AgentFox menu. |
-| `ask_in_browser` | Ask the user to pick an option in Firefox (buttons on Fox and in the AgentFox menu) and wait for the answer. |
+| `fox_message` | Show the user a short message: Fox says it on the page they look at, and it stays in the AgentFox menu. |
+| `ask_in_browser` | Ask the user to pick an option (buttons on Fox and in the AgentFox menu); waits for the answer. |
 
 ## Privacy
 
