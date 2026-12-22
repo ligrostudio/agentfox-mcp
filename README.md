@@ -23,12 +23,12 @@ This repository holds the documentation. The source code is not public.
 3. In a terminal:
 
    ```sh
-   npx -y agentfox-mcp@0.16.1 install
+   npx -y agentfox-mcp@latest install
    ```
 
 4. Back in Firefox, the AgentFox setup page finds your agents and connects the ones you choose.
 
-Check the setup any time: `npx -y agentfox-mcp@0.16.1 doctor`.
+Check the setup any time: `npx -y agentfox-mcp@latest doctor`.
 
 ## What the agent gets
 
